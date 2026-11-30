@@ -17,7 +17,7 @@ object ActivityUtils {
         val context = symphony.applicationContext
         val clipboardManager = context.getSystemService(ClipboardManager::class.java)
         clipboardManager.setPrimaryClip(ClipData.newPlainText(null, text))
-        Toast.makeText(context, symphony.t.CopiedXToClipboard(text).toString(), Toast.LENGTH_SHORT).show()
+        Toast.makeText(context, "Скопировано: $text", Toast.LENGTH_SHORT).show()
     }
 
     fun makePersistableReadableUri(context: Context, uri: Uri) {
